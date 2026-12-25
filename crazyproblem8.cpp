@@ -10,7 +10,7 @@
 // - Identify overloaded hours.
 // - Find the hour with the highest shortage.
 // - Calculate total unmet energy.
-#include <iostream>
+#include <iostream>  
 using namespace std;
 
 int main()
